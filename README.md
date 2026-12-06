@@ -161,20 +161,6 @@ An emergency healthcare coordination system focused on ambulance routing and hos
 [+] Cloud & Infrastructure                 Docker / AWS
 ```
 
----
-
-## `$ git stats`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vigneshachar283&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22C55E&icon_color=22C55E&text_color=C9D1D9" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vigneshachar283&layout=compact&hide_border=true&bg_color=0D1117&title_color=22C55E&text_color=C9D1D9" />
-
-</div>
-
----
-
 ## `$ ping vignesh`
 
 Interested in backend engineering, distributed systems, open-source collaboration, or building something meaningful?
