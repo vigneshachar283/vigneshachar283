@@ -124,19 +124,7 @@ An asynchronous email scheduling backend built around background jobs and contro
 
 `Node.js` `TypeScript` `PostgreSQL` `Prisma` `Redis` `BullMQ`
 
-### 03. Konnevo
-
-A student collaboration platform with backend functionality for profiles, teams, projects, and events.
-
-- REST API development.
-- Authentication using Better Auth.
-- PostgreSQL database with Prisma ORM.
-- Modular backend architecture.
-- Automated testing using Vitest.
-
-`Express` `TypeScript` `PostgreSQL` `Prisma` `Better Auth`
-
-### 04. ResQWave
+### 03. ResQWave
 
 An emergency healthcare coordination system focused on ambulance routing and hospital availability.
 
